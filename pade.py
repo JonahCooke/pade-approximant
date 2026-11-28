@@ -24,7 +24,6 @@ def function_generator(x):
 
 
 def driver():
-    """You know what this is"""
     n = N+1
     m = M+1
     P  = sp.Function(f'P^{N}_{M}')(DOMAIN_VAR)
