@@ -84,5 +84,5 @@ The structure and writing of the code is mine. What Claude did:
 
 * Assisted with file management and copied my notebook edits into `pade.py`.
 * Extracted this code's commits from a larger private repo and relabeled the commits.
-* Created the general structure of this README and wrote parts of it (requirements, run commands, project layout, contact), plus formatting and consistency edits.
+* Created the general structure of this README and wrote parts of it (requirements, part of the run instructions, project layout, contact), plus formatting and consistency edits.
 * While helping me write this README, noticed a bug that computed the Taylor polynomial to a higher order than the Padé approximant.
