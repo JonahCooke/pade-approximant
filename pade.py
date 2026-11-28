@@ -95,7 +95,7 @@ def symbolic_solution_generator(solutions, ays, bs, n, m):
 
 def plotter(f, sol,m,n):
     """Handles plotting of function and its padé approximation. WARNING: if there are other symbolic values other than the variable of expansion, you need to specify a numerical value with 'f.subs{var,value}' before passing it to the plotter"""
-    plot((f,(x, RANGE[0], RANGE[1]),f"Function: {f}"),(sol,(x, RANGE[0], RANGE[1]), "Padé"),(f.series(x, x0, n+m).removeO(),(x, RANGE[0], RANGE[1]),"Taylor"),legend=True)
+    plot((f,(x, RANGE[0], RANGE[1]),f"Function: {f}"),(sol,(x, RANGE[0], RANGE[1]), "Padé"),(f.series(x, x0, n+m-1).removeO(),(x, RANGE[0], RANGE[1]),"Taylor"),legend=True)
 
 if __name__ == "__main__":
     driver()
