@@ -39,8 +39,15 @@ def function_generator(x):
 ## Results
  The pade.py will output the math in a semi-readable form in the terminal, and the pade.ipynb will output the math in rendered latex, both will generate a copyable unrendered latex form as well.  
 The code will also use SYMPY's own plotting mechanism to plot the original function the Taylor expansion and the Pade expansion.
-  
 
+Example notebook output:  
+
+  $\displaystyle P^{5}_{4}{\left(x \right)} = \frac{\frac{551 x^{5}}{166320} - \frac{53 x^{3}}{396} + x}{\frac{5 x^{4}}{11088} + \frac{13 x^{2}}{396} + 1}$
+
+LaTeX:
+P^{5}_{4}{\left(x \right)} = \frac{\frac{551 x^{5}}{166320} - \frac{53 x^{3}}{396} + x}{\frac{5 x^{4}}{11088} + \frac{13 x^{2}}{396} + 1}
+
+![alt text](image.png)
 ## Method
 
 ## Project layout

@@ -8,12 +8,12 @@ from sympy.abc import x,y,z # add in single value alphabetic variables here
 #r_0, x_p = sp.symbols(r'r_0 \dot{x}') #specify multiple special variables here
 #f = sp.Function('f')(x) # specify symbolic function names like this
 
-N = 3           #Order of numerator
-M = 3           #Order of denomenator
+N = 5           #Order of numerator
+M = 4           #Order of denomenator
 DOMAIN_VAR = x  #Sets the main variable (needs to be specified for expansion handling)
 x0 = 0          #Point expanison is about
 
-RANGE = (0,5)  #plot range
+RANGE = (0,7)  #plot range
 
 def function_generator(x):
     """
@@ -95,12 +95,7 @@ def symbolic_solution_generator(solutions, ays, bs, n, m):
 
 def plotter(f, sol,m,n):
     """Handles plotting of function and its padé approximation. WARNING: if there are other symbolic values other than the variable of expansion, you need to specify a numerical value with 'f.subs{var,value}' before passing it to the plotter"""
-    p1 = plot(f,(x, RANGE[0], RANGE[1]),legend=True, show=False)
-    p2 = plot(sol,(x, RANGE[0], RANGE[1]),legend=True, show=False)
-    p3 = plot(f.series(x, x0, m+n+1).removeO(),(x, RANGE[0], RANGE[1]),legend=True, show=False)
-    p1.append(p2[0])
-    p1.append(p3[0])
-    p1.show()
+    plot((f,(x, RANGE[0], RANGE[1]),f"Function: {f}"),(sol,(x, RANGE[0], RANGE[1]), "Padé"),(f.series(x, x0, n+m).removeO(),(x, RANGE[0], RANGE[1]),"Taylor"),legend=True)
 
 if __name__ == "__main__":
     driver()
