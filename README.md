@@ -75,8 +75,6 @@ P^{5}_{4}{\left(x \right)} = \frac{\frac{551 x^{5}}{166320} - \frac{53 x^{3}}{39
 | `pade.py` | The script: user inputs at the top; prints the approximant (pretty-printed and as LaTeX) and plots it with the function and its Taylor polynomial. |
 | `pade.ipynb` | The same code as a notebook, rendering the result as LaTeX. |
 | `image.png` | The example plot shown above. |
-| `pade.txt` | An earlier version of the script, set up for the [5/3] approximant of log(1 + x)·cos(x) on (0, 2); it plots only the function and the approximant. |
-| `pade (pico.save recovery).py` | An editor recovery copy of that earlier version, identical except for whitespace. |
 | `.vscode/ltex.dictionary.en-US.txt` | Spell-checker word list for the editor. |
 
 ## Contact
